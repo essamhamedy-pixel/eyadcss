@@ -1,0 +1,104 @@
+
+.links {
+    text-decoration: none;
+    color: white;
+}
+.btn {
+    border-radius: 13px;
+    color: white;
+    background: linear-gradient(135deg, blue, purple);
+    border: 0;
+    box-shadow: 1px 1px 30px black;
+    transform: scale(0.7);
+    padding: 20px;
+}
+
+body {
+    margin: 0;
+    font-family: "Tahoma", sans-serif;
+    background: linear-gradient(135deg, blue, aqua);
+    color: #333;
+    line-height: 1.8;
+}
+
+header {
+    background: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, blue, purple);
+    box-shadow: 1px 1px 30px black;
+    justify-content: space-between;
+    display: flex;
+}
+
+.headerimg {
+    width: 120px;
+    height: 120pxpx;
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 70px;
+    box-shadow: 1px 1px 30px black;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 1px 1px 30px black;
+    background: linear-gradient(135eg, blue, purple);
+}
+
+.section h2 {
+    color: #1565c0;
+    margin-bottom: 10px;
+}
+
+.p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.img-box {
+    text-align: center;
+    margin: 20px 0;
+    background: linear-gradient(135deg, blue, purple);
+}
+
+.img-box img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, blue, purple);
+    color: white;
+    margin-top: 30px;
+    border-radius: 13px;
+    box-shadow: 1px 1px 30px black;
+}
+
+footer img {
+    border-radius: 13px;
+    box-shadow: 1px 1px 30px black;
+    width: 100px;
+    height: 100px;
+}    
+.fimg {
+    width: 726px;
+    height: 606px;
+    box-shadow: 1px 1px 30px black;
+    border-radius: 13px;
+}
